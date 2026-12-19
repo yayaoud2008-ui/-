@@ -1,0 +1,384 @@
+{
+  "version": 1,
+  "nextOrderNumber": 1043,
+  "drops": [
+    {
+      "id": "drop-desert",
+      "slug": "desert",
+      "name": "مسار الصحراء",
+      "shortName": "الصحراء",
+      "englishName": "Desert",
+      "tagline": "دفء الرمال تحت ليل الجنوب",
+      "description": "إصدار محدود مستلهم من كثبان تيميمون وجانت عند الغروب. قطن ثقيل بوزن 480 غرام بقصّات واسعة وخياطة بارزة تعكس صبر الصحراء وثباتها.",
+      "theme": {
+        "primary": "#D4A33A",
+        "secondary": "#8C621F",
+        "bg": "#0B0A08",
+        "text": "#F6F1E7"
+      },
+      "coverImage": "/src/assets/images/hero_desert_masar_1797701798759.jpg",
+      "pattern": "dunes",
+      "isFeatured": true,
+      "isUpcoming": false,
+      "launchDate": null,
+      "order": 1,
+      "createdAt": "2026-12-19T17:41:13.371Z",
+      "updatedAt": "2026-12-19T17:41:13.371Z"
+    },
+    {
+      "id": "drop-sea",
+      "slug": "sea",
+      "name": "مسار البحر",
+      "shortName": "البحر",
+      "englishName": "Sea",
+      "tagline": "هدوء الساحل عند الفجر الأزرق",
+      "description": "قطع تقنية مصممة لأمسيات المتوسط بين الجزائر ووهران وبجاية. أنسجة مقاومة للرطوبة والرياح بدرجات الأزرق الكحلي والفولاذي العميق.",
+      "theme": {
+        "primary": "#4E92D6",
+        "secondary": "#1E4C7D",
+        "bg": "#070B12",
+        "text": "#EEF4FA"
+      },
+      "coverImage": "/src/assets/images/hero_sea_masar_1797701799971.jpg",
+      "pattern": "waves",
+      "isFeatured": false,
+      "isUpcoming": false,
+      "launchDate": null,
+      "order": 2,
+      "createdAt": "2026-12-19T17:41:13.371Z",
+      "updatedAt": "2026-12-19T17:41:13.371Z"
+    },
+    {
+      "id": "drop-mountain",
+      "slug": "mountain",
+      "name": "مسار الجبل",
+      "shortName": "الجبل",
+      "englishName": "Mountain",
+      "tagline": "صلابة الصخر ووضوح القمم",
+      "description": "استيحاء مباشر من جرجرة وجبال الأوراس المغطاة بالضباب. تصاميم متعددة الجيوب بأزرار مخفية وأقمشة ثقيلة تمنحك حضوراً متزناً في الشارع.",
+      "theme": {
+        "primary": "#A3B0BC",
+        "secondary": "#56626E",
+        "bg": "#0A0B0D",
+        "text": "#F2F4F6"
+      },
+      "coverImage": "/src/assets/images/hero_mountain_masar_1797701798712.jpg",
+      "pattern": "peaks",
+      "isFeatured": false,
+      "isUpcoming": false,
+      "launchDate": null,
+      "order": 3,
+      "createdAt": "2026-12-19T17:41:13.371Z",
+      "updatedAt": "2026-12-19T17:41:13.371Z"
+    },
+    {
+      "id": "drop-forest",
+      "slug": "forest",
+      "name": "مسار الغابة",
+      "shortName": "الغابة",
+      "englishName": "Forest",
+      "tagline": "ظلال الأرز وسكون الشريعة",
+      "description": "مجموعة خريفية شتوية قادمة قريباً، تحاكي غابات الأرز الكثيفة بأقمشة فليس سميكة ودرجات الأخضر العميق مع لمسات سوداء هادئة.",
+      "theme": {
+        "primary": "#4E9F6F",
+        "secondary": "#24583B",
+        "bg": "#070C09",
+        "text": "#EDF5EF"
+      },
+      "coverImage": "/src/assets/images/hero_forest_masar_1797701799886.jpg",
+      "pattern": "leaves",
+      "isFeatured": false,
+      "isUpcoming": true,
+      "launchDate": "2026-12-28T17:41:13.371Z",
+      "order": 4,
+      "createdAt": "2026-12-19T17:41:13.371Z",
+      "updatedAt": "2026-12-19T17:41:13.371Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-d1",
+      "dropId": "drop-desert",
+      "slug": "desert-dune-hoodie",
+      "name": "هودي كثبان تيميمون",
+      "description": "هودي واسع من القطن الجزائري الفاخر بوزن 480 جم/م². قبعة مزدوجة الطبقات، أكتاف منسدلة، ولمسة غسيل إنزيمي تمنحه ملمساً ناعماً ومظهراً متيناً يدوم لسنوات.",
+      "material": "100% قطن مشط ثقيل — 480 GSM",
+      "fit": "قصة Boxy Oversized واسعة",
+      "price": 6800,
+      "images": [
+        "/src/assets/images/product_hoodie_studio_1797701799977.jpg",
+        "/src/assets/images/hero_desert_masar_1797701798759.jpg"
+      ],
+      "stock": {
+        "S": 2,
+        "M": 5,
+        "L": 4,
+        "XL": 1
+      },
+      "isLimited": true,
+      "isFeatured": true,
+      "createdAt": "2026-12-19T17:41:13.371Z",
+      "updatedAt": "2026-12-19T17:41:13.371Z"
+    },
+    {
+      "id": "prod-d2",
+      "dropId": "drop-desert",
+      "slug": "sahara-nomad-overshirt",
+      "name": "سترة رمال الدرب",
+      "description": "جاكيت قصير مربع القصة بأزرار كبس مخفية وياقة معمارية مصقولة. مثالي للتنسيق فوق هودي أو تيشيرت ثقيل خلال ليالي الصحراء والمدينة.",
+      "material": "تويل قطني مقاوم للرياح — 360 GSM",
+      "fit": "قصة Cropped Relaxed متوازنة",
+      "price": 8900,
+      "images": [
+        "/src/assets/images/product_jacket_studio_1797701800507.jpg",
+        "/src/assets/images/hero_desert_masar_1797701798759.jpg"
+      ],
+      "imageFilter": "sepia(0.28) saturate(1.15) brightness(0.98)",
+      "stock": {
+        "S": 1,
+        "M": 3,
+        "L": 2,
+        "XL": 2
+      },
+      "isLimited": true,
+      "isFeatured": false,
+      "createdAt": "2026-12-19T17:41:13.371Z",
+      "updatedAt": "2026-12-19T17:41:13.371Z"
+    },
+    {
+      "id": "prod-d3",
+      "dropId": "drop-desert",
+      "slug": "djanet-horizon-set",
+      "name": "سويتشيرت أفق جانت",
+      "description": "قطعة أساسية محدودة الإصدار مستوحاة من ألوان الغسق الذهبي. حواف مطاطية سميكة وخياطة مزدوجة على كامل الأكمام والكتفين.",
+      "material": "قطن فرنش تيري ثقيل — 440 GSM",
+      "fit": "قصة Oversized مريحة",
+      "price": 5900,
+      "images": [
+        "/src/assets/images/hero_desert_masar_1797701798759.jpg",
+        "/src/assets/images/product_hoodie_studio_1797701799977.jpg"
+      ],
+      "stock": {
+        "S": 3,
+        "M": 1,
+        "L": 3,
+        "XL": 0
+      },
+      "isLimited": true,
+      "isFeatured": false,
+      "createdAt": "2026-12-19T17:41:13.371Z",
+      "updatedAt": "2026-12-19T17:41:13.371Z"
+    },
+    {
+      "id": "prod-s1",
+      "dropId": "drop-sea",
+      "slug": "coast-shell-jacket",
+      "name": "جاكيت موج الفجر",
+      "description": "سترة ساحلية عملية مصممة بطبقة خارجية طاردة للرطوبة والهواء البحري. تفاصيل معدنية مطفية وجيوب صدر متناظرة تمنحها حضوراً عصرياً حاداً.",
+      "material": "نايلون تقني معالج مع بطانة قطنية",
+      "fit": "قصة Relaxed Boxy",
+      "price": 9400,
+      "images": [
+        "/src/assets/images/hero_sea_masar_1797701799971.jpg",
+        "/src/assets/images/product_jacket_studio_1797701800507.jpg"
+      ],
+      "stock": {
+        "S": 2,
+        "M": 4,
+        "L": 2,
+        "XL": 1
+      },
+      "isLimited": true,
+      "isFeatured": true,
+      "createdAt": "2026-12-19T17:41:13.371Z",
+      "updatedAt": "2026-12-19T17:41:13.371Z"
+    },
+    {
+      "id": "prod-s2",
+      "dropId": "drop-sea",
+      "slug": "mediterranean-heavy-hoodie",
+      "name": "هودي أعماق المتوسط",
+      "description": "نفس القصة الهندسية الشهيرة لهودي مسار ولكن بصبغة أزرق ساحلي داكن تتناغم مع ضوء الغسق. قطعة مثالية لإطلالة مسائية واثقة.",
+      "material": "100% قطن مشط ثقيل — 480 GSM",
+      "fit": "قصة Boxy Oversized",
+      "price": 6900,
+      "images": [
+        "/src/assets/images/product_hoodie_studio_1797701799977.jpg",
+        "/src/assets/images/hero_sea_masar_1797701799971.jpg"
+      ],
+      "imageFilter": "hue-rotate(175deg) saturate(0.75) brightness(0.88)",
+      "stock": {
+        "S": 2,
+        "M": 2,
+        "L": 1,
+        "XL": 3
+      },
+      "isLimited": true,
+      "isFeatured": false,
+      "createdAt": "2026-12-19T17:41:13.371Z",
+      "updatedAt": "2026-12-19T17:41:13.371Z"
+    },
+    {
+      "id": "prod-m1",
+      "dropId": "drop-mountain",
+      "slug": "djurdjura-ridge-jacket",
+      "name": "سترة حافة جرجرة",
+      "description": "قطعة صخرية ثقيلة بلون فولاذي مطفي مع خطوط خياطة معززة على المرفقين والصدر. تمنحك حماية مريحة وتفاصيل متقنة طوال اليوم.",
+      "material": "كانفاس قطني مزدوج النسج — 420 GSM",
+      "fit": "قصة Structured Oversized",
+      "price": 9200,
+      "images": [
+        "/src/assets/images/product_jacket_studio_1797701800507.jpg",
+        "/src/assets/images/hero_mountain_masar_1797701798712.jpg"
+      ],
+      "imageFilter": "grayscale(0.95) contrast(1.06)",
+      "stock": {
+        "S": 1,
+        "M": 4,
+        "L": 3,
+        "XL": 2
+      },
+      "isLimited": true,
+      "isFeatured": true,
+      "createdAt": "2026-12-19T17:41:13.371Z",
+      "updatedAt": "2026-12-19T17:41:13.371Z"
+    },
+    {
+      "id": "prod-m2",
+      "dropId": "drop-mountain",
+      "slug": "auras-peak-zip",
+      "name": "جاكيت سحاب الأوراس",
+      "description": "مصمم ليتحمل برد المرتفعات بأناقة الشارع الحضري. ياقة عالية واقية وسحاب معدني ثقيل مع جيب داخلي مخفي.",
+      "material": "قطن مغسول ثقيل مع بطانة فليس خفيفة",
+      "fit": "قصة Boxy Fit",
+      "price": 8400,
+      "images": [
+        "/src/assets/images/hero_mountain_masar_1797701798712.jpg",
+        "/src/assets/images/product_jacket_studio_1797701800507.jpg"
+      ],
+      "stock": {
+        "S": 3,
+        "M": 2,
+        "L": 1,
+        "XL": 2
+      },
+      "isLimited": true,
+      "isFeatured": false,
+      "createdAt": "2026-12-19T17:41:13.371Z",
+      "updatedAt": "2026-12-19T17:41:13.371Z"
+    },
+    {
+      "id": "prod-f1",
+      "dropId": "drop-forest",
+      "slug": "chrea-cedar-fleece",
+      "name": "هودي أرز الشريعة",
+      "description": "قطعة استباقية من درب الغابة المرتقب. خامة فليس سميكة بلون أخضر أرزي عميق تعكس سكون الطبيعة الجبلية في الشمال الجزائري.",
+      "material": "فليس قطني كثيف — 500 GSM",
+      "fit": "قصة Oversized دافئة",
+      "price": 7400,
+      "images": [
+        "/src/assets/images/hero_forest_masar_1797701799886.jpg",
+        "/src/assets/images/product_hoodie_studio_1797701799977.jpg"
+      ],
+      "stock": {
+        "S": 2,
+        "M": 3,
+        "L": 2,
+        "XL": 1
+      },
+      "isLimited": true,
+      "isFeatured": true,
+      "createdAt": "2026-12-19T17:41:13.371Z",
+      "updatedAt": "2026-12-19T17:41:13.371Z"
+    },
+    {
+      "id": "prod-f2",
+      "dropId": "drop-forest",
+      "slug": "canopy-overshirt",
+      "name": "سترة ظل الصنوبر",
+      "description": "نسخة محدودة للغاية بلمسة خضراء داكنة وقماش متماسك. عدد القطع الكلي لا يتجاوز 30 قطعة مرقّمة داخل الدرب.",
+      "material": "تويل قطني ثقيل مصبوغ طبيعياً",
+      "fit": "قصة Relaxed Boxy",
+      "price": 9100,
+      "images": [
+        "/src/assets/images/product_hoodie_studio_1797701799977.jpg",
+        "/src/assets/images/hero_forest_masar_1797701799886.jpg"
+      ],
+      "imageFilter": "hue-rotate(92deg) saturate(0.65) brightness(0.84)",
+      "stock": {
+        "S": 1,
+        "M": 2,
+        "L": 1,
+        "XL": 1
+      },
+      "isLimited": true,
+      "isFeatured": false,
+      "createdAt": "2026-12-19T17:41:13.371Z",
+      "updatedAt": "2026-12-19T17:41:13.371Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-seed-1",
+      "orderNumber": "MSR-1041",
+      "productId": "prod-d1",
+      "productName": "هودي كثبان تيميمون",
+      "productImage": "/src/assets/images/product_hoodie_studio_1797701799977.jpg",
+      "dropId": "drop-desert",
+      "dropName": "مسار الصحراء",
+      "size": "L",
+      "quantity": 1,
+      "unitPrice": 6800,
+      "shippingFee": 400,
+      "totalPrice": 7200,
+      "customerName": "أمين بوعلام",
+      "phone": "0554128934",
+      "wilayaCode": 16,
+      "wilayaName": "الجزائر",
+      "address": "حي حيدرة، شارع قدور رحيم عمارة 14",
+      "status": "confirmed",
+      "createdAt": "2026-12-18T23:41:13.371Z",
+      "updatedAt": "2026-12-19T05:41:13.371Z"
+    },
+    {
+      "id": "ord-seed-2",
+      "orderNumber": "MSR-1042",
+      "productId": "prod-s1",
+      "productName": "جاكيت موج الفجر",
+      "productImage": "/src/assets/images/hero_sea_masar_1797701799971.jpg",
+      "dropId": "drop-sea",
+      "dropName": "مسار البحر",
+      "size": "M",
+      "quantity": 1,
+      "unitPrice": 9400,
+      "shippingFee": 550,
+      "totalPrice": 9950,
+      "customerName": "سارة بن علي",
+      "phone": "0661839201",
+      "wilayaCode": 31,
+      "wilayaName": "وهران",
+      "address": "حي العقيد لطفي، إقامة الياسمين الطابق 3",
+      "status": "new",
+      "createdAt": "2026-12-19T13:41:13.371Z",
+      "updatedAt": "2026-12-19T13:41:13.371Z"
+    }
+  ],
+  "admins": [],
+  "auditLogs": [
+    {
+      "id": "log-seed-1",
+      "actorEmail": "system",
+      "actorRole": "SUPER_ADMIN",
+      "action": "SYSTEM_SEED",
+      "details": "تهيئة المتجر الأولي بـ 4 دروب و 9 قطع محدودة الإصدار",
+      "ip": "127.0.0.1",
+      "createdAt": "2026-12-19T17:41:13.371Z"
+    }
+  ],
+  "settings": {
+    "whatsappNumber": "213550000000",
+    "announcementText": "كل درب… مسار · التوصيل متوفر لجميع 58 ولاية · الدفع عند الاستلام",
+    "shippingEnabled": true,
+    "freeShippingAbove": null
+  }
+}
